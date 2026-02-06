@@ -272,7 +272,6 @@ public class Board : MonoBehaviour
         foreach (Vector3Int cells in puzzles[0].cells)
         {
             Vector3Int tilePos = cells + offset;
-            Vector2Int pos = new Vector2Int(tilePos.x, tilePos.y);
             SetTile(tilePos, block);
             //Debug.Log(cells);
         }
