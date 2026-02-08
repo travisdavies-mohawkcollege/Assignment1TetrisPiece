@@ -8,6 +8,4 @@ using UnityEngine;
 public struct PieceBag
 {
     public Tetronimo[] tetronimos;
-    public bool[] nextPiece;
-    public bool[] lastPiece;
 }
